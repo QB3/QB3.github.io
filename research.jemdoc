@@ -4,10 +4,12 @@
 
 == Papers
 
+- 2027
+-- I. Nath, T. Stanic, J. Bose, G. Gidel, *Q. Bertrand* [https://arxiv.org/pdf/2610.20674 On the Stability and Convergence of Flow Map Training], ICLR 2027
+-- S. Martin, A. Gagneux, *Q. Bertrand*, R. Emonet, M. Massias [https://proceedings.mlr.press/v202/lachapelle23a/lachapelle23a.pdf Beyond the Manifold Hypothesis: Hybrid Spectral Parameterizations for Flow Matching], ICLR 2027
+
 - 2026
--- I. Nath, T. Stanic, J. Bose, G. Gidel, *Q. Bertrand* [https://arxiv.org/pdf/2610.20674 On the Stability and Convergence of Flow Map Training]
 -- S. Tom, *Q. Bertrand*, J. Bose, G. Gidel [https://openreview.net/pdf?id=sWVDqeX4ux Fixed-Point Rates for Self-Distillation of Flow Maps]
--- S. Martin, A. Gagneux, *Q. Bertrand*, R. Emonet, M. Massias [https://proceedings.mlr.press/v202/lachapelle23a/lachapelle23a.pdf Beyond the Manifold Hypothesis: Hybrid Spectral Parameterizations for Flow Matching]
 -- C. Chalayer, *Q. Bertrand*, E. Morvant, R. Emonet [https://hal.science/hal-05715450v1 Mitigating Memorization in Closed-Form Flow Matching with Bootstrap Aggregating], ECML 2026
 -- *Q. Bertrand*, M. Massias [https://memorization-generalization.github.io/ Tutorial on the Generalization of Diffusion and Flow Matching Models] *ICML 2026 Tutorial*
 
